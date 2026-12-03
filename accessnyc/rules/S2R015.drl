@@ -16,7 +16,7 @@ rule "s2_r015"
         
         Household(city == "NYC", livingRenting == true, livingRentalType in ("RentControlled", "HDFC", "RentRegulatedHotel", "MitchellLama","Section213")) 
         Person(headOfHousehold == true, livingRentalOnLease == true, age >= 62)  
-        IncomeHouseholdTotalYearlyLessGifts ( amount <= 50000 )
+        IncomeHouseholdTotalYearlyLessGifts ( amount <= 75000 )
 
     then
     

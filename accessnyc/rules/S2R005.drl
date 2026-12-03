@@ -13,10 +13,10 @@ rule "s2_r005"
     
     when
         
-        Household(city == "NYC", livingRenting == true, livingRentalType in ("RentControlled", "HDFC", "MitchellLama","Section213")) 
+        Household(city == "NYC", livingRenting == true, livingRentalType in ("RentControlled", "HDFC", "MitchellLama","Section213", "RentRegulatedHotel")) 
         Person(age >= 18, headOfHousehold == true, livingRentalOnLease == true) 
         IncomeHeadHasS2R005Income(value == true)
-        IncomeHouseholdTotalYearly ( amount <= 50000) 
+        IncomeHouseholdTotalYearly ( amount <= 75000) 
 
 
     then
